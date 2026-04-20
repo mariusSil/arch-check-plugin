@@ -1,0 +1,19 @@
+{
+  "name": "arch-check",
+  "version": "0.1.0",
+  "description": "Fast architectural scout for PRs or planned features. Dispatches parallel agents to map related components, check prior architectural decisions via git history, identify twin bugs and cross-service coupling, and enumerate risks in three tiers. Produces a brief, reviewer-ready summary with a verdict.",
+  "author": {
+    "name": "Marius Silenskis"
+  },
+  "homepage": "https://github.com/mariusSil/arch-check-plugin",
+  "license": "MIT",
+  "keywords": [
+    "architecture",
+    "code-review",
+    "pr-review",
+    "pre-implementation",
+    "risk-analysis",
+    "parallel-agents",
+    "claude-code"
+  ]
+}
